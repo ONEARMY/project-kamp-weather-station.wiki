@@ -35,7 +35,7 @@ It would be nice to include: paper citations (DOI or other if not doi not availa
 * 2 Axis Ultrasonic Anemometer
   * PROS: inexpensive, DIY, high precision, high reliability, low power
   * CONS: challenging electronics
-  * resources: [Soldernerd.com](https://soldernerd.com/arduino-ultrasonic-anemometer/),[Digital Measurement Sampling at least 81khz](http://www.optiloading.be/willem/Arduino/speeding.pdf), [Analog phase shift measurement for flow applications](http://dx.doi.org/10.1063/1.1140614), ]
+  * resources: [Soldernerd.com](https://soldernerd.com/arduino-ultrasonic-anemometer/),[Digital Measurement (getting 81kS/s ++](http://www.optiloading.be/willem/Arduino/speeding.pdf), [Analog phase shift measurement (flow)](http://dx.doi.org/10.1063/1.1140614)
   * Hardware: (?)
   * attempt by @Anze-, not yet started
 ## 5. wind direction
