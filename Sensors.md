@@ -14,7 +14,8 @@ Low consumption:
 <li>acoustic sound level</li>
 </ol>
 
-for each parameter we will here list what sensors have been considered, attempts, tests and results:
+For each parameter we will here discuss what sensors have been considered, attempts, tests and results.
+It would be nice to include: paper citations (DOI or other if not doi not available), exact hardware, materials source and availability. 
 
 
 ## 1. rainfall
