@@ -36,9 +36,18 @@ Some parameters do not change much over a (relatively speaking) small piece of l
 But other parameters will need to be measured in many positions:
 * temperature, humidity, sunlight (shade/sunrise/sunset), wind intensity and direction, noise levels
 
+...from this observation it only makes sense to have a system with one single more complex node, measuring all the parameters, wirelessly connected to other simpler nodes.
+Given a starting requirement is of at least 4 total positions, we could use 1 "master" node and 3 slave nodes.
 
 ## Power requirements
 
+The nodes will need to be fully self sufficient. Each node will need a power harvesting system and a power storage system onboard.
 
 
 ## Costs, manufacturing and future-proofing
+
+In average the nodes would need to cost about 150€. Having 4 nodes we could try to arrange the total budget of 600€ to be 220€ for the master and 125€ for the other nodes.
+
+For manufacturing, 3D printing, recycling and upcycling of materials are considered as a long term requirement of the project. To improve the possibility of expanding and tailoring the system to anyone needs, it might be helpful to achieve a high degree of DIY-ability for the project.
+
+For future proofing, it would be welcome to include OTA updates, expansion plugs for general connection ports as SPI and I2C.
