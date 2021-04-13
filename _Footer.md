@@ -1,0 +1,1 @@
+Licensed under MIT. See repo LICENCE for more details.
