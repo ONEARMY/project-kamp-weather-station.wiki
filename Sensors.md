@@ -6,7 +6,8 @@ Standard consumption: (we can accept a higher power consumption for these sensor
 
 Low consumption:
 * ambient light
-* wind intensity and direction
+* wind intensity
+* wind direction
 * temperature
 * humidity
 * acoustic sound level
