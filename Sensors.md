@@ -33,7 +33,7 @@ It would be nice to include: paper citations (DOI or other if not doi not availa
 * attempt by @jerzeek
 ## 4. wind intensity
 * 2 Axis Ultrasonic Anemometer
-  * PROS: inexpensive, DIY, high precision, high reliability, low power
+  * PROS: measures both intensity and direction, inexpensive, DIY, high precision, high reliability, low power
   * CONS: challenging electronics
   * resources: [Soldernerd.com](https://soldernerd.com/arduino-ultrasonic-anemometer/),[Digital Measurement (getting 81kS/s ++) ](http://www.optiloading.be/willem/Arduino/speeding.pdf), [Analog phase shift measurement (flow)](http://dx.doi.org/10.1063/1.1140614)
   * Hardware: (?)
