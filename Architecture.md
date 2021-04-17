@@ -6,9 +6,14 @@ So we have multiple ways to create the system:
 
 ## Communications
 There are a couple of ways to communicate with the nodes:
-* WiFi but this is only possible if it is in close range with Dave's router
+* WiFi
+  * Built-in for ESP microcontrollers
+  * only possible if the nodes are in close range within each other
 * RF (2.4 GHz) This is a low range communication module (NRF24L01)
-* LoRa (868 MHz) A low power (around 100mA when sending data), long-range (1500 - 3000m) method to send data between modules (Ebyte E32-868T30D)
+  * Same frequency as wifi, simpler protocol can give more range
+* LoRa (868 MHz)
+  * low power (around 100mA when sending data)
+  * long-range (1500 - 3000m) method to send data between modules (Ebyte E32-868T30D)
 ### Child-Parrent communication
 LoRa is the most attractive method to communicate between the child and parent nodes. The module specified above uses a package buffer size of 512 bytes, divided into frames of 58 bytes. And that's big enough to fit all the data (in string format). 
 ### Parrent-User communication
