@@ -29,15 +29,56 @@ It would be nice to include: paper citations (DOI or other if not doi not availa
   * resources: [M.T. Charact. and Design of Circuit for Piezoelectric Acoustic Disdrometer, Ravi Bagree, Delft](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.1028.3905&rep=rep1&type=pdf)
   * Hardware: (?)
   * attemps: [Piezo Disdrometer](/ONEARMY/project-kamp-weather-station/wiki/Piezo-Disdrometer), @Anze-, in progress
+
+
+## 2. Solar radiation
+
+Measuring solar radiation is necessary to provide accurate estimates for solar power generation, independent of the solar cell of choice
+
+* Solar panel
+  * pro: provides power
+  * con: does not provide a cell-independent sunlight radiation measurement, estimates will vary based on chosen solar cell
+* Pyranomter
+  * pro: provides a cell-independent power measurement, industry standard
+  * con: can be expensive depending on which technology it's based on
+  * sensing approaches: thermopile, peltier cell, multiple photodiodes combination, single photodiode
+
+[ Burgt, A.P. van der (2020) Designing a Low-Cost Autonomous Pyranometer. ](http://essay.utwente.nl/82693/)
+[Low-cost data logging device to measure irradiance based on a Peltier cell and artificial neural networks](https://iopscience.iop.org/article/10.1088/1742-6596/1433/1/012008)
+
+based on available literature (papers and thesis research) an appropriate multiple photodiode combination can give better results when compared to Peltier cell systems, maintaining comparable hardware and simpler data processing.
+
+The cited Thesis [Burgt] reports best performance is achieved ( RMSE of 16Watts ) when using a combination of the following sensors:
+
+* SI1145:
+  * digital sensor (I2C)
+  * High dynamic range 1 LUX to 128000 lux
+  * High resolution down to .1 lux
+  * Two Bandwidths: IR + VIS
+[Dev. Info](https://wolles-elektronikkiste.de/en/si1145-als-ir-uv-und-ps-sensor)
+![](https://wolles-elektronikkiste.de/wp-content/uploads/2019/11/spectral_response_si1145.png)
+
+* GYML8511
+ * analog sensor
+ * 280-390nm [UV complementary Band]
+
+the model and parameters for watts irradiation calculation are provided in the thesis paper.
+
+
+
+
+
+
 ## 3. ambient light
 attempt by @jerzeek
-We want to measure ambient light to where it is best to place solar panels. the intensity of light is measured in Lux, 100.000 lux is direct sunlight, 20.000 lux is in the shade on a bright day, 400 lux is sunset, 0.2 lux is a full moon at night. If we power the system by solar we could also derive the light intensity from the power generation
+We want to measure ambient light for many reasons, like knowing how much shade is provided by some trees, what are sunrise/sunset times given the conformation of the land and adjusting power readings for eventual solar panels placed at such location.
+Light intensity is measured in Lux, ranging from 100.000 lux (under direct sunlight), to 20.000 lux (shade on a bright day), to 400 lux (at sunset), down to 0.2 lux for a full moon at night
 
 **Options**
 
 * LDR (light dependent resistor)
   * pro: cheap
-  * con: resistance does not tell much, no liniar response, requires analog pin
+  * con: resistance does not tell much, no linear response, requires analog pin
   * price: €0.37
 
 * BH1750
@@ -45,14 +86,11 @@ We want to measure ambient light to where it is best to place solar panels. the 
   * con: only up to 65000 lux
   * price: €3.30
 * TSL2591
-  * pro: up to 88.000 lux
-  * con: more expensice
+  * pro: up to 88.000 lux [still not in range]
+  * con: more expensive
   * price: €8.35
-* Solar panel
-  * pro: provides power
-  * con: requires a volt and amp meter to know how much it is generating (ina201)
 
-Conclusion: bh1750 works good, but only measuring solarpanel would also work
+Conclusion: bh1750 works good
 
 
 
