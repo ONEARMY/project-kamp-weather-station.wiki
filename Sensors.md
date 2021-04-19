@@ -43,7 +43,10 @@ Measuring solar radiation is necessary to provide accurate estimates for solar p
   * con: can be expensive depending on which technology it's based on
   * sensing approaches: thermopile, peltier cell, multiple photodiodes combination, single photodiode
 
+Literature references:
+
 [ Burgt, A.P. van der (2020) Designing a Low-Cost Autonomous Pyranometer. ](http://essay.utwente.nl/82693/)
+
 [Low-cost data logging device to measure irradiance based on a Peltier cell and artificial neural networks](https://iopscience.iop.org/article/10.1088/1742-6596/1433/1/012008)
 
 based on available literature (papers and thesis research) an appropriate multiple photodiode combination can give better results when compared to Peltier cell systems, maintaining comparable hardware and simpler data processing.
@@ -56,13 +59,16 @@ The cited Thesis [Burgt] reports best performance is achieved ( RMSE of 16Watts 
   * High resolution down to .1 lux
   * Two Bandwidths: IR + VIS
 [Dev. Info](https://wolles-elektronikkiste.de/en/si1145-als-ir-uv-und-ps-sensor)
-![](https://wolles-elektronikkiste.de/wp-content/uploads/2019/11/spectral_response_si1145.png)
 
-* GYML8511
- * analog sensor
- * 280-390nm [UV complementary Band]
+ * GYML8511
+   * analog sensor
+   * 280-390nm [UV complementary Band]
 
-the model and parameters for watts irradiation calculation are provided in the thesis paper.
+
+ <img src="https://github.com/ONEARMY/project-kamp-weather-station/blob/wiki-files/SI1145%2BGYML8511_combined_response.png" alt="Girl in a jacket" width="450" height="300"> 
+
+
+the model and fitted parameters for irradiation calculation are provided in the thesis paper.
 
 
 
@@ -71,6 +77,7 @@ the model and parameters for watts irradiation calculation are provided in the t
 
 ## 3. ambient light
 attempt by @jerzeek
+
 We want to measure ambient light for many reasons, like knowing how much shade is provided by some trees, what are sunrise/sunset times given the conformation of the land and adjusting power readings for eventual solar panels placed at such location.
 Light intensity is measured in Lux, ranging from 100.000 lux (under direct sunlight), to 20.000 lux (shade on a bright day), to 400 lux (at sunset), down to 0.2 lux for a full moon at night
 
