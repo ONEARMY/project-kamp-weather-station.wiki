@@ -16,6 +16,6 @@ There are a couple of ways to communicate with the nodes:
   * low power (around 600mA when sending data and around 25mA for receiving data)
   * long-range (1500 - 3000m) method to send data between modules (Ebyte E32-868T30D)
 ### Child-Parrent communication
-LoRa is the most attractive method to communicate between the child and parent nodes. The module specified above uses a package buffer size of 512 bytes, divided into frames of 58 bytes. And that's big enough to fit all the data (in string format). 
+LoRa is the most attractive method to communicate between the child and parent nodes. The module specified above uses a package buffer size of 512 bytes, divided into frames of 58 bytes. And one frame is probably big enough to fit all the data (in string format). 
 ### Parrent-User communication
 We propose to use a web-based system to show all of the data to the end-user in graphs and roses. But this is still open for debate. 
