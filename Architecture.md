@@ -12,9 +12,9 @@ There are a couple of ways to communicate with the nodes:
   * only possible if the nodes are in close range within each other
 * RF (2.4 GHz) This is a low range communication module (NRF24L01)
   * Same frequency as wifi, simpler protocol can give more range
-* LoRa (868 MHz)
+* LoRa (868 MHz) (Ebyte E32-868T30D)
   * low power (around 600mA when sending data and around 25mA for receiving data)
-  * long-range (1500 - 3000m) method to send data between modules (Ebyte E32-868T30D)
+  * long-range (1500 - 3000m) method to send data between modules
 ### Child-Parrent communication
 LoRa is the most attractive method to communicate between the child and parent nodes. The module specified above uses a package buffer size of 512 bytes, divided into frames of 58 bytes. And one frame is probably big enough to fit all the data (in string format). 
 ### Parrent-User communication
