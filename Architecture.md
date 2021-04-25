@@ -11,7 +11,8 @@ There are a couple of ways to communicate with the nodes:
   * Built-in for ESP microcontrollers (or use an external ESP01 module via serial)
   * only possible if the nodes are in close range within each other
 * RF (2.4 GHz) This is a low range communication module (NRF24L01)
-  * Same frequency as wifi, simpler protocol can give more range
+  * Same frequency as wifi
+  * Simpler protocol can give more range (0-1500m max)
 * LoRa (868 MHz) (Ebyte E32-868T30D)
   * low power (around 200mA when sending data and around 25mA for receiving data)
   * long-range (1500 - 4000m) method to send data between modules
