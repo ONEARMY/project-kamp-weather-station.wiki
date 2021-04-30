@@ -72,11 +72,11 @@ the model and fitted parameters for irradiation calculation are provided in the 
 
 First test run on the 25/04/2021, sensors provide good data, but combining data for an improved output is challenging:
 
- <img src="https://github.com/ONEARMY/project-kamp-weather-station/blob/wiki-files/triband_pyranometer_test25_04_2021.png" width="450" height="300"> 
+ <img src="https://github.com/ONEARMY/project-kamp-weather-station/blob/main/triband_pyranometer_test25_04_2021.png" width="450" height="300"> 
 
 using "mymodel1" model lowpass(a*viss+(viss-irs)*uvs/b, c):
 
- <img src="https://github.com/ONEARMY/project-kamp-weather-station/blob/wiki-files/triband_pyranometer_test25_04_2021_mymodel1.png" width="450" height="300"> 
+ <img src="https://github.com/ONEARMY/project-kamp-weather-station/blob/main/triband_pyranometer_test25_04_2021_mymodel1.png" width="450" height="300"> 
 
 
 
