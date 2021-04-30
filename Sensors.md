@@ -65,7 +65,7 @@ The cited Thesis [Burgt] reports best performance is achieved ( RMSE of 16Watts 
    * 280-390nm [UV complementary Band]
 
 
- <img src="https://github.com/ONEARMY/project-kamp-weather-station/blob/wiki-files/SI1145%2BGYML8511_combined_response.png" alt="Girl in a jacket" width="450" height="300"> 
+ <img src="https://github.com/ONEARMY/project-kamp-weather-station/blob/main/SI1145%2BGYML8511_combined_response.png" width="450" height="300"> 
 
 
 the model and fitted parameters for irradiation calculation are provided in the thesis paper.
