@@ -28,7 +28,7 @@ Measures temperature (2x), Humidity, Pressure, light, soil, and power every 10 m
 
 ***
 ### Schematic:
-
+To do...
 ***
 ### Code:
 The code can be found [here](https://github.com/ONEARMY/project-kamp-weather-station/blob/Prototype-information/prototype/Weather%20station%20node%20-%20esphome.yaml)
