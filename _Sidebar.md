@@ -7,4 +7,4 @@
 
 **Release:**
 
-... nothing here yet!
+1. [First Prototype](/ONEARMY/project-kamp-weather-station/wiki/First-Prototype)
