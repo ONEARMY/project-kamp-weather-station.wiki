@@ -1,6 +1,8 @@
 This page will describe the first prototype.
 
 
+<img src="https://github.com/ONEARMY/project-kamp-weather-station/blob/Prototype-information/img/WeatherStationPrototype.jpg" width="300">
+
 
 ### Function:
 Measures temperature (2x), Humidity, Pressure, light, soil, and power every 10 minutes and shares this over wi-fi to Home Assistant. It is powered by solar.
@@ -29,5 +31,5 @@ Measures temperature (2x), Humidity, Pressure, light, soil, and power every 10 m
 
 ***
 ### Code:
-
+The code can be found [here](https://github.com/ONEARMY/project-kamp-weather-station/blob/Prototype-information/prototype/Weather%20station%20node%20-%20esphome.yaml)
 
